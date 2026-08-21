@@ -1,0 +1,70 @@
+还需要哪些步骤，才能有可以看的剧本？
+1. TASK-029 — Natural Chinese Script Evaluation
+现在最该做。
+目标：
+让 Script Evaluation 不再依赖固定标签，而能识别自然中文中的：
+- 开场钩子
+- 主角目标
+- 冲突
+- 新信息
+- 反转
+- 集尾悬念
+- 人物关系推进
+- 情绪变化
+否则 LLM 写得越自然，评分越可能被低估。
+2. TASK-030 — LLM Script Rewrite Pass
+让 LLM 在生成后做一次“短剧化改写”：
+输入：
+当前剧本
+story_state
+blueprint
+evaluation problems
+输出：
+更强开场
+更短对白
+更密集冲突
+更强 cliffhanger
+更适合竖屏短剧节奏
+这一步会比继续写规则更有效。
+3. TASK-031 — Character Bible
+目前人物是临时生成的。
+需要在 Blueprint 后生成：
+主角
+反派
+盟友
+证人
+关键关系
+人物欲望
+人物秘密
+人物口头风格
+否则 LLM 每次生成可能人物稳定性不足。
+4. TASK-032 — Human-readable Export
+需要导出一个可看的 Markdown：
+项目标题
+Research 摘要
+Drama DNA
+Blueprint
+人物小传
+10集大纲
+1-3集剧本
+Script Evaluation
+风险提示
+这样你才能真正像审剧本一样看。
+5. TASK-033 — Manual Review Loop
+加一个人工反馈入口：
+drama script review <candidate_id>
+记录：
+保留
+重写
+人物不对
+节奏太慢
+冲突不够
+继续生成第4-10集
+推荐下一步
+我建议下一步做：
+TASK-029 — Natural Chinese Script Evaluation
+因为现在 DeepSeek 已经能产出“像剧本的东西”，但系统自己的 evaluator 还没跟上。
+当前结论：
+DeepSeek creative generation: 可用雏形
+Deterministic fallback: 稳定但模板感强
+最大瓶颈: 自然中文剧本评价 + 二次改写

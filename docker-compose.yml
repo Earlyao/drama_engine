@@ -1,0 +1,45 @@
+services:
+  api:
+    build: .
+    environment:
+      APP_NAME: drama-engine
+      ENVIRONMENT: development
+      DEBUG: "true"
+      LOG_LEVEL: INFO
+      DATABASE_URL: postgresql+asyncpg://drama:drama@postgres:5432/drama_engine
+      REDIS_URL: redis://redis:6379/0
+      OPENAI_API_KEY: ""
+      DEFAULT_MODEL: ""
+      LLM_PROVIDER: openai
+      LLM_CHEAP_MODEL: ""
+      LLM_STANDARD_MODEL: ""
+      LLM_STRONG_MODEL: ""
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: drama_engine
+      POSTGRES_USER: drama
+      POSTGRES_PASSWORD: drama
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U drama -d drama_engine"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+volumes:
+  postgres_data:

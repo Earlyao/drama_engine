@@ -1,0 +1,5 @@
+Role: Reviser.
+Expected output: a validated revised StoryCandidate structured object.
+Revise a candidate using judge feedback while preserving core story identity and useful Drama DNA.
+Do not copy source material.
+The caller will provide the structured output schema.

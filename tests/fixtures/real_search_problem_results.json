@@ -1,0 +1,30 @@
+[
+  {
+    "query": "短剧 周榜",
+    "title": "短剧排行榜",
+    "url": "https://www.cnr.cn/wjzg/wjzgydd/toplist.html",
+    "snippet": "短剧周榜\n排名\n名称\n播放量\n平台方\n八零喜事多，冷面硬汉宠上天\n628038317\n抖音\n七零打猎，我让野猪排队撞树\n533066134\n抖音"
+  },
+  {
+    "query": "2026 热播短剧",
+    "title": "2026热门短剧推荐：《好一個乖乖女》全集免费观看",
+    "url": "https://example.com/article/good-girl",
+    "snippet": "盘点2026年最火短剧，好一個乖乖女热度上升。"
+  },
+  {
+    "query": "2026 热播短剧",
+    "title": "《家裏家外》播放量破10亿",
+    "url": "https://example.com/news/home",
+    "snippet": "短剧《家里家外》本周热播。"
+  },
+  {"query": "短剧 热度排行", "title": "爱奇艺", "url": "https://www.iqiyi.com", "snippet": "爱奇艺短剧风云榜"},
+  {"query": "短剧 热度排行", "title": "风云榜", "url": "https://www.iqiyi.com/ranks1/35/0", "snippet": "短剧排行榜"},
+  {"query": "短剧 热度排行", "title": "2025红果短剧排名", "url": "https://example.com/rank", "snippet": "短剧榜单"},
+  {"query": "短剧 周榜", "title": "6月01日-6月07日", "url": "https://example.com/date", "snippet": "本周短剧"},
+  {"query": "红果 热播短剧", "title": "免费短剧全集无广告", "url": "https://hongguoduanju.com", "snippet": "红果短剧导航页面"},
+  {"query": "短剧 周榜", "title": "奇幻", "url": "https://example.com/category", "snippet": "短剧分类"},
+  {"query": "短剧 周榜", "title": "7|八零媳妇富农家|逆袭", "url": "https://duanju007.com", "snippet": "| 7 | 八零媳妇富农家 | 逆袭 | 抖音 | 122 |"},
+  {"query": "短剧 热度排行", "title": "下载和播放量", "url": "https://example.com/help", "snippet": "下载和播放量说明"},
+  {"query": "短剧 热度排行", "title": "榜（热度值为选定期间创意热度的总和，不代表收入）", "url": "https://example.com/help2", "snippet": "热度值说明"},
+  {"query": "短剧 热度排行", "title": "设局反击将父权规训给碾得粉碎本来短剧的节奏就很快", "url": "https://example.com/review", "snippet": "剧情评论"}
+]

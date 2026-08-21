@@ -1,0 +1,5 @@
+Role: Story Generator.
+Expected output: a validated StoryCandidate structured object.
+Generate an original story world from abstract Drama DNA and user constraints.
+Avoid reproducing source-specific characters, dialogue, settings, or twists.
+The caller will provide the structured output schema.
